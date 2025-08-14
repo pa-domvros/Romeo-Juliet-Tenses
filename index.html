@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Story of Romeo and Juliet — Verb Forms Practice (B2)</title>
+<style>
+:root{ --ink:#bbb; --muted:#999; --accent:#72aeff; --bg:#1a1a1a; --card:#222; }
+*{ box-sizing:border-box }
+body{ margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.3 }
+header, footer{ text-align:center; padding:0.8rem }
+header h1{ margin:.2rem 0 .4rem; font-size:clamp(1.4rem,2.8vw,2rem) }
+header p{ margin:0; color:var(--muted); font-size:0.95rem }
+.wrap{ max-width:1000px; margin:0 auto; padding:0.8rem }
+
+.card{ background:var(--card); border:1px solid #333; border-radius:14px; box-shadow:0 1px 3px rgba(0,0,0,.15); margin:0.8rem 0; overflow:hidden; display:grid; grid-template-columns:1fr; align-items:start }
+@media(min-width:720px){ .card{ grid-template-columns:0.3fr 0.7fr } }
+.card .media{ width:100%; height:auto; display:block; object-fit:contain; background:#333 }
+.card .pad{ padding:0.8rem 1rem; min-width:0 }
+.pad p{ overflow-wrap:anywhere; }
+
+header.wrap img{ width:100%; max-width:300px; height:auto; border-radius:12px; object-fit:contain; background:#333 }
+
+h2{ margin:.2rem 0 .5rem; font-size:clamp(1.2rem,2.5vw,1.6rem); color:var(--accent) }
+.pad p { margin:0 0 .6rem; font-size:0.95rem }
+
+input.gap{
+  display:inline-block;
+  min-width:12ch;
+  width:auto;
+  max-width:100%;
+  border:none;
+  border-bottom:2px solid #777;
+  padding:.1rem .2rem;
+  margin:0 .1rem;
+  font:inherit;
+  background:#333;
+  transition:border-color .3s;
+  color:inherit;
+  box-sizing:border-box;
+}
+.controls{ display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.5rem }
+button{ cursor:pointer; background:var(--accent); color:#fff; border:0; border-radius:6px; padding:.4rem .7rem; font-weight:600; font-size:0.9rem }
+button.alt{ background:#6c757d }
+button.submit-btn{ background:#28a745; }
+.show-answers-btn { display:none; }
+
+footer{ font-weight:600; font-size:.9rem; color:#888; border-top:1px solid #333; margin-top:1.5rem; padding:0.8rem }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img alt="Cover" src="0.jpg"/>
+  <h2>The Story of Romeo and Juliet</h2>
+  <p><i>Based on William Shakespeare (adapted by Panagiotis Domvros, English &amp; Drama Teacher)</i></p>
+</header>
+
+<main class="wrap">
+<section class="card">
+<img alt="Illustration 1" class="media" src="1.jpg"/>
+<div class="pad">
+<p>
+The Montagues and Capuletes, the two most important families of Verona, <input class="gap" data-answer="were"/> (be) bitter enemies.
+Romeo, the son of Lord Montague <input class="gap" data-answer="was"/> (be) in love with Lord Capulet’s niece Rosaline.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 2" class="media" src="2.jpg"/>
+<div class="pad">
+<p>
+But at a feast which <input class="gap" data-answer="was given"/> (give) by Capulet, and which Romeo attended disguised by a mask, he <input class="gap" data-answer="saw"/> (see) Juliet, Capulet’s daughter, and <input class="gap" data-answer="fell"/> (fall) in love with her and she with him.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 3" class="media" src="3.jpg"/>
+<div class="pad">
+<p>
+After the feast <input class="gap" data-answer="had finished"/> (finish) he overheard, under her window, Juliet <input class="gap" data-answer="saying"/> (say) that she <input class="gap" data-answer="had fallen"/> (fall) in love with him.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 4" class="media" src="4.jpg"/>
+<div class="pad">
+<p>
+Romeo, after he <input class="gap" data-answer="had made"/> (make) a long speech with words of love for her he <input class="gap" data-answer="managed"/> (manage) <input class="gap" data-answer="to persuade"/> (persuade) her to marry him secretly.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 5" class="media" src="5.jpg"/>
+<div class="pad">
+<p>
+The couple <input class="gap" data-answer="were married"/> (marry) next day with the help of Friar Laurence, a priest.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 6" class="media" src="6.jpg"/>
+<div class="pad">
+<p>
+In the meantime, Mercutio, a friend of Romeo, <input class="gap" data-answer="met"/> (meet) Tybalt, a relative of Juliet, who <input class="gap" data-answer="was annoyed"/> (annoy) so much by his discovery of Romeo’s presence at the feast that he <input class="gap" data-answer="started"/> (start) <input class="gap" data-answer="quarreling"/> (quarrel) with Mercutio.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 7" class="media" src="7.jpg"/>
+<div class="pad">
+<p>
+While they <input class="gap" data-answer="were fighting"/> (fight) Romeo <input class="gap" data-answer="came"/> (come). He <input class="gap" data-answer="attempted"/> (attempt) to stop Tybalt and talk reasonably with him, but Tybalt and Mercutio continued <input class="gap" data-answer="fighting"/> (fight), and Mercutio <input class="gap" data-answer="was killed"/> (kill) in the end. When Romeo <input class="gap" data-answer="saw"/> (see) his best friend dead he <input class="gap" data-answer="fought"/> (fight) with Tybalt and <input class="gap" data-answer="killed"/> (kill) him.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 8" class="media" src="8.jpg"/>
+<div class="pad">
+<p>
+After <input class="gap" data-answer="being"/> (be) punished with banishment he <input class="gap" data-answer="left"/> (leave) Verona for Mantua early next day. He <input class="gap" data-answer="had spent"/> (spend) the previous night with Juliet and <input class="gap" data-answer="had promised"/> (promise) her that everything <input class="gap" data-answer="would be"/> (be) all right, since the friar <input class="gap" data-answer="had told"/> (tell) him that he <input class="gap" data-answer="intended"/> (intend) <input class="gap" data-answer="to reveal"/> (reveal) Romeo’s marriage when the time <input class="gap" data-answer="was"/> (be) right.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 9" class="media" src="9.jpg"/>
+<div class="pad">
+<p>
+Unfortunately Capulet <input class="gap" data-answer="told"/> (tell) his daughter Juliet that he <input class="gap" data-answer="had decided"/> (decide) that she <input class="gap" data-answer="should marry"/> (marry) Count Paris. Juliet <input class="gap" data-answer="desperately tried"/> (desperately try) to find excuses <input class="gap" data-answer="to avoid"/> (avoid) this marriage, but her father <input class="gap" data-answer="insisted"/> (insist) on her <input class="gap" data-answer="marrying"/> (marry) Count Paris. Juliet <input class="gap" data-answer="asked"/> (ask) the friar for advice. He suggested that she <input class="gap" data-answer="should agree"/> (agree) <input class="gap" data-answer="to marry"/> (marry) the Count.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 10" class="media" src="10.jpg"/>
+<div class="pad">
+<p>
+However, on the night before the wedding she <input class="gap" data-answer="drank"/> (drink) a special medicine which <input class="gap" data-answer="made"/> (make) her <input class="gap" data-answer="look"/> (look) dead for forty-two hours. The friar, on the other hand, <input class="gap" data-answer="would warn"/> (warn) Romeo, who <input class="gap" data-answer="would rescue"/> (rescue) her from the grave when she <input class="gap" data-answer="woke"/> (wake) up and <input class="gap" data-answer="would carry"/> (carry) her to Mantua. The friar’s message must <input class="gap" data-answer="have been lost"/> (lose), and Romeo <input class="gap" data-answer="heard"/> (hear) that Juliet <input class="gap" data-answer="had died"/> (die). <input class="gap" data-answer="Buying"/> (Buy) poison, he came to the grave <input class="gap" data-answer="to have"/> (have) a last look of Juliet.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 11" class="media" src="11.jpg"/>
+<div class="pad">
+<p>
+To his bad luck he <input class="gap" data-answer="happened"/> (happen) to meet Count Paris outside the grave. They <input class="gap" data-answer="fought"/> (fight) and Paris <input class="gap" data-answer="was killed"/> (kill). Then Romeo, after a last kiss on Juliet’s’ lips, <input class="gap" data-answer="drank"/> (drink) the poison and <input class="gap" data-answer="died"/> (die).
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+<section class="card">
+<img alt="Illustration 12" class="media" src="12.jpg"/>
+<div class="pad">
+<p>
+When Juliet <input class="gap" data-answer="woke"/> (wake) up and <input class="gap" data-answer="found"/> (find) Romeo dead by her side <input class="gap" data-answer="holding"/> (hold) the cup in his hand she <input class="gap" data-answer="broke"/> (break) down. <input class="gap" data-answer="Guessing"/> (Guess) what <input class="gap" data-answer="had happened"/> (happen), she <input class="gap" data-answer="killed"/> (kill) herself with a knife. After <input class="gap" data-answer="hearing"/> (hear) what <input class="gap" data-answer="had happened"/> (happen) by the Friar and Count Paris’s servant the two families realised how foolish they <input class="gap" data-answer="had been"/> (be) to have been enemies and forgot their hatred for each other.
+</p>
+<div class="controls">
+      <button class="submit-btn" onclick="checkAnswers(this)">Submit</button>
+      <button class="show-answers-btn" onclick="reveal(this)">Show answers</button>
+      <button class="alt" onclick="clearAns(this)">Clear</button>
+    </div>
+</div>
+</section>
+</main>
+
+<footer>
+    ✨✍️  Panagiotis Domvros, English & Drama Teacher ✍️✨
+</footer>
+
+<script>
+function normalize(s){
+  return (s||'').toLowerCase().replace(/[^a-z0-9\s]/g,'').trim();
+}
+
+function cardFor(btn){
+  return btn.closest('.card');
+}
+
+function controlsFor(btn){
+  return btn.closest('.controls');
+}
+
+function checkAnswers(btn) {
+  const card = cardFor(btn);
+  const inputs = card.querySelectorAll('input.gap');
+  let hasMistake = false;
+  inputs.forEach(inp => {
+    const userAnswer = normalize(inp.value);
+    const correctAnswer = normalize(inp.dataset.answer);
+    const isCorrect = userAnswer === correctAnswer;
+    inp.style.borderColor = isCorrect ? 'green' : '#cc3333';
+    if (!isCorrect) hasMistake = true;
+  });
+  const ctrl = controlsFor(btn);
+  const showBtn = ctrl.querySelector('.show-answers-btn');
+  if (showBtn) showBtn.style.display = hasMistake ? 'inline-block' : 'none';
+}
+
+function reveal(btn){
+  const card = cardFor(btn);
+  card.querySelectorAll('input.gap').forEach(inp => {
+    inp.value = inp.dataset.answer || '';
+    inp.style.borderColor = '#777';
+  });
+  const ctrl = controlsFor(btn);
+  const showBtn = ctrl.querySelector('.show-answers-btn');
+  if (showBtn) showBtn.style.display = 'none';
+}
+
+function clearAns(btn){
+  const card = cardFor(btn);
+  card.querySelectorAll('input.gap').forEach(inp => {
+    inp.value = '';
+    inp.style.borderColor = '#777';
+  });
+  const ctrl = controlsFor(btn);
+  const showBtn = ctrl.querySelector('.show-answers-btn');
+  if (showBtn) showBtn.style.display = 'none';
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && e.target.classList.contains('gap')) {
+    e.preventDefault();
+    const card = e.target.closest('.card');
+    const btn = card.querySelector('button.submit-btn');
+    if (btn) checkAnswers(btn);
+  }
+});
+</script>
+</body>
+</html>
